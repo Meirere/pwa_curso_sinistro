@@ -1,0 +1,17 @@
+{
+  "name": "Perícia em Local de Sinistro de Trânsito - CTP",
+  "short_name": "Sinistro CTP",
+  "description": "Curso de Perícia em Local de Sinistro de Trânsito",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#111111",
+  "theme_color": "#0b3d91",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "1254x1254",
+      "type": "image/png"
+    }
+  ]
+}
