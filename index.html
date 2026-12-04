@@ -65,12 +65,31 @@ h1 {
   padding-left: 22px;
   color: #ddd;
   line-height: 1.7;
+  text-align: justify;
 }
 
 .info {
   font-size: 1.05rem;
   line-height: 1.6;
   color: #ddd;
+}
+
+.instrutor p {
+  text-align: justify;
+}
+
+.perfil-instrutor {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.foto-instrutor {
+  width: 76px;
+  height: 76px;
+  flex-shrink: 0;
+  object-fit: cover;
+  border-radius: 50%;
 }
 
 .valor {
@@ -126,7 +145,7 @@ footer {
 
 <div class="container">
 
-<img src="icon.png"
+<img src="icon_aula_gravada.png"
      alt="Curso de Perícia em Local de Sinistro de Trânsito"
      class="capa">
 
@@ -139,31 +158,63 @@ Perícia em Local de Sinistro de Trânsito
 <h2>Ementa</h2>
 
 <ul class="ementa">
-  <li>Definições e conceitos fundamentais</li>
+  <li>Definições e conceitos fundamentais;</li>
 
-  <li>Legislação aplicada à perícia de trânsito</li>
+  <li>Legislação aplicada à perícia de trânsito;</li>
 
-  <li>Exame em pessoas</li>
+  <li>Exame em pessoas;</li>
 
   <li>
     Exame em veículos — identificação, características, avarias, danos,
-    exames em lâmpadas e exames em pneus
+    exames em lâmpadas e exames em pneus;
   </li>
 
-  <li>Exame em sistemas de freios de veículos pesados</li>
+  <li>Exame em sistemas de freios de veículos pesados;</li>
 
   <li>
     Exame do local — características geométricas da via, sinalização,
     pavimento, condições ambientais, vestígios e marcas no pavimento,
     amarração cartesiana, amarração por triangulação e demais elementos
-    de interesse pericial
+    de interesse pericial;
   </li>
 
-  <li>Dinâmica e reconstrução do sinistro</li>
+  <li>Dinâmica e reconstrução do sinistro;</li>
 
-  <li>Elaboração do laudo pericial</li>
+  <li>Elaboração do laudo pericial.</li>
 </ul>
 
+</div>
+
+<div class="bloco">
+  <h2>Sobre o instrutor</h2>
+
+  <div class="info instrutor">
+    <div class="perfil-instrutor">
+      <img src="foto_instrutor.jpeg"
+           alt="Meirere Lúcio Pereira"
+           class="foto-instrutor"
+           width="76"
+           height="76">
+
+      <div>
+        <strong>Meirere Lucio Pereira</strong><br>
+        Perito criminal e professor de Física
+      </div>
+    </div>
+
+    <p>
+      Licenciado em Física pela Universidade Federal Rural de Pernambuco (UFRPE)
+      e mestre em Ensino de Física pela Universidade Federal de Pernambuco (UFPE).
+      Atua na Polícia Científica de Pernambuco, com experiência em perícias de
+      sinistros de trânsito.
+    </p>
+
+    <p>
+      Nas aulas gravadas, aborda as etapas da perícia de trânsito, do levantamento
+      de vestígios e do exame da via e dos veículos à análise da dinâmica do
+      sinistro e à elaboração do laudo pericial.
+    </p>
+  </div>
 </div>
 
 <div class="bloco">
@@ -171,7 +222,7 @@ Perícia em Local de Sinistro de Trânsito
 <h2>Investimento</h2>
 
 <div class="valor">
-R$ 600,00
+R$ 499,00
 </div>
 
 </div>
@@ -185,14 +236,14 @@ Pagamento via PIX.
 <br><br>
 Chave PIX (CPF):
 <br>
-<span class="pix">064.697.494-70</span>
+<span class="pix">074.419.214-57</span>
 </div>
 
 <button class="botao" onclick="copiarPix()">
 Copiar chave PIX
 </button>
 <a class="botao whatsapp"
-   href="https://wa.me/5581994159837?text=Ol%C3%A1%21%20Estou%20enviando%20o%20comprovante%20de%20pagamento%20do%20curso%20Per%C3%ADcia%20em%20Local%20de%20Sinistro%20de%20Tr%C3%A2nsito."
+   href="https://wa.me/5581995478290?text=Ol%C3%A1%21%20Estou%20enviando%20o%20comprovante%20de%20pagamento%20do%20curso%20Per%C3%ADcia%20em%20Local%20de%20Sinistro%20de%20Tr%C3%A2nsito."
    target="_blank"
    rel="noopener">
 Enviar comprovante pelo WhatsApp
@@ -205,7 +256,7 @@ Enviar comprovante pelo WhatsApp
 </a>
 
 <footer>
-© Perito Meirere
+© 2026 CTP
 </footer>
 
 </div>
@@ -213,7 +264,7 @@ Enviar comprovante pelo WhatsApp
 <script>
 
 function copiarPix() {
-  const chave = '064.697.494-70';
+  const chave = '074.419.214-57';
 
   navigator.clipboard.writeText(chave)
     .then(() => {
