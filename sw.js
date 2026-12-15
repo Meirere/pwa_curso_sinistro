@@ -1,4 +1,4 @@
-const CACHE_NAME = 'sinistro-ctp-cache-v1';
+const CACHE_NAME = 'sinistro-ctp-cache-v2';
 
 const urlsToCache = [
   './',
